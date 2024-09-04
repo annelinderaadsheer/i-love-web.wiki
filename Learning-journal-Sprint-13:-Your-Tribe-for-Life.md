@@ -2,5 +2,12 @@
 
 ## your-tribe-for-life-squad-page
 
-[Link naar Miro Teamcanvas / Inspiratiebord](https://miro.com/app/board/uXjVKjp9VhE=/)
+**Woensdag 04/09**
+* [Link naar Miro Teamcanvas / Inspiratiebord](https://miro.com/app/board/uXjVKjp9VhE=/)
+
+* [Projectboard met alle taken](https://github.com/users/Jason2426/projects/8)
+
+Vandaag hebben we alle taken die op het projectboard staan verdeeld onder ons groepje.
+
+Vandaag hebben we het project opgezet met svelte.kit.
 
