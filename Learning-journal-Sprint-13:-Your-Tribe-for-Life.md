@@ -18,3 +18,5 @@ Vandaag hebben we alle taken die op het projectboard staan verdeeld onder ons gr
 Ook hebben we met ons groepje een week planning gemaakt in Google Agenda wanneer we op school aanwezig zullen zijn.
 
 Vandaag hebben we het project opgezet met svelte.kit.
+
+Bron: https://docs.directus.io/blog/getting-started-directus-sveltekit.html
