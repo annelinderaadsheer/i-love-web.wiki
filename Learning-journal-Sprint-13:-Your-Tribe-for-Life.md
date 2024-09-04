@@ -19,4 +19,4 @@ Ook hebben we met ons groepje een week planning gemaakt in Google Agenda wanneer
 
 Vandaag hebben we het project opgezet met svelte.kit.
 
-Bron: https://docs.directus.io/blog/getting-started-directus-sveltekit.html
+Bronnen hiervoor: https://docs.directus.io/blog/getting-started-directus-sveltekit.html & https://kit.svelte.dev/
