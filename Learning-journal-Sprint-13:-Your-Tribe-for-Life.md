@@ -6,7 +6,7 @@
 * Hoe werk ik het best effectief samen via Github?
 * 
 
-## your-tribe-for-life-squad-page
+# your-tribe-for-life-squad-page
 
 **Woensdag 04/09**
 * [Link naar Miro Teamcanvas / Inspiratiebord](https://miro.com/app/board/uXjVKjp9VhE=/)
@@ -36,4 +36,6 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 * https://github.com/Rapha2002/your-tribe-profile-card/issues/3
 
 * https://github.com/nmiaa/your-tribe-profile-card/issues/4
+
+# your-tribe-for-life-profile-card
 
