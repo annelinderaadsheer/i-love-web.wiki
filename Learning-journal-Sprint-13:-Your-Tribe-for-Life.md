@@ -25,3 +25,12 @@ Bronnen hiervoor: https://docs.directus.io/blog/getting-started-directus-sveltek
 
 Vanuit de issues hebben we de stukjes code waar we aan gaan werken onder verdeeld in ons groepje. Ik en Ellenoor werken aan de Topbar component, en aan de Squadpage. Vanuit de issue maak ik gelijk een nieuwe branch aan voor die issue en zo kunnen we ook gelijk werken met pull requests. 
 
+## Issues ingeschoten voor 1e jaars
+* https://github.com/Sebastiaan-hva/your-tribe-profile-card/issues/4
+
+* https://github.com/noxinput/your-tribe-profile-card/issues/4
+
+* https://github.com/Rapha2002/your-tribe-profile-card/issues/3
+
+* https://github.com/nmiaa/your-tribe-profile-card/issues/4
+
