@@ -27,7 +27,7 @@ Vanuit de issues hebben we de stukjes code waar we aan gaan werken onder verdeel
 
 ## Issues ingeschoten voor 1e jaars
 
-Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite kaartje. 
+Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite kaartje en vooral gekeken naar hun HTML en CSS.
 
 * https://github.com/Sebastiaan-hva/your-tribe-profile-card/issues/4
 
