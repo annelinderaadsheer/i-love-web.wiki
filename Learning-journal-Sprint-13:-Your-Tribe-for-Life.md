@@ -51,5 +51,8 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 
 **Vrijdag 06/09**
 
-Voor het visite kaartje wat we moeten gaan maken ben ik gaan brainstormen en heb ik op internet inspiratie opgezocht -
+Voor het visite kaartje wat we moeten gaan maken ben ik gaan brainstormen en heb ik op Pinterest inspiratie gezocht van online portfolios en in een [Figma bord](https://www.figma.com/design/0VS0ryFFIvIRjPrNJuUdWw/Brainstormen-visitekaartje?t=E1Vs54IrMRkMmTHk-0) bord gezet.
+
+<img width="1470" alt="Scherm­afbeelding 2024-09-08 om 20 13 15" src="https://github.com/user-attachments/assets/11ad3802-cac7-4a12-87dc-70e442706f03">
+
 
