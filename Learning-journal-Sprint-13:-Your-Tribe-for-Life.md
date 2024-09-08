@@ -13,6 +13,8 @@
 
 * [Projectboard met alle taken](https://github.com/users/Jason2426/projects/8)
 
+* [Link naar Repository](https://github.com/Jason2426/your-tribe-for-life-squad-page)
+
 Vandaag hebben we alle taken die op het projectboard staan verdeeld onder ons groepje.
 
 Ook hebben we met ons groepje een week planning gemaakt in Google Agenda wanneer we op school aanwezig zullen zijn.
@@ -24,6 +26,14 @@ Bronnen hiervoor: https://docs.directus.io/blog/getting-started-directus-sveltek
 **Donderdag 05/09**
 
 Vanuit de issues hebben we de stukjes code waar we aan gaan werken onder verdeeld in ons groepje. Ik en Ellenoor werken aan de Topbar component, en aan de Squadpage. Vanuit de issue maak ik gelijk een nieuwe branch aan voor die issue en zo kunnen we ook gelijk werken met pull requests. 
+
+Ik ben begonnen met een topbar component te maken en heb hiervoor een topbar.svelte bestand gemaakt in components. 
+
+Tutorial die ik hiervoor heb gekeken: https://www.youtube.com/watch?v=xwiER0u9YS0.
+
+Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen bekijken.
+
+**Vrijdag 06/09**
 
 ## Issues ingeschoten voor 1e jaars
 
@@ -38,4 +48,6 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 * https://github.com/nmiaa/your-tribe-profile-card/issues/4
 
 # your-tribe-for-life-profile-card
+
+
 
