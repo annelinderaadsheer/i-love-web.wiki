@@ -46,3 +46,8 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 * https://github.com/nmiaa/your-tribe-profile-card/issues/4
 
 # your-tribe-for-life-profile-card
+
+## Brainstormen visite kaartje
+
+
+
