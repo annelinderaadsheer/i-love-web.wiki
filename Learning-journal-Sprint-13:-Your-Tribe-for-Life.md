@@ -1,5 +1,3 @@
-# Learning journal Sprint 13: Your Tribe for Life
-
 ## Leervragen:
 
 * Hoe zet ik een project op met svelte.kit?
