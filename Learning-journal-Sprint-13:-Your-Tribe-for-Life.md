@@ -49,5 +49,7 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 
 ## Brainstormen visite kaartje
 
+**Vrijdag 06/09**
 
+Voor het visite kaartje wat we moeten gaan maken ben ik gaan brainstormen en heb ik op internet inspiratie opgezocht -
 
