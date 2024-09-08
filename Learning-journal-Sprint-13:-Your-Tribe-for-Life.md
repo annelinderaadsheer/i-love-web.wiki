@@ -1,8 +1,8 @@
 ## Leervragen:
 
+* Hoe kan ik ervoor zorgen dat ik het hele jaar gemotiveerd en gefocust blijf?
 * Hoe zet ik een project op met svelte.kit?
-* Hoe werk ik het best effectief samen via Github?
-* 
+* Hoe werk ik het best effectief samen via Github doormiddel van een Projectboard / Issues?
 
 # your-tribe-for-life-squad-page
 
@@ -46,6 +46,3 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 * https://github.com/nmiaa/your-tribe-profile-card/issues/4
 
 # your-tribe-for-life-profile-card
-
-
-
