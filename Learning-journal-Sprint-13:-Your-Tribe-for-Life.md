@@ -33,7 +33,7 @@ Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen be
 
 **Vrijdag 06/09**
 
-## Issues ingeschoten voor 1e jaars
+# Issues ingeschoten voor 1e jaars
 
 Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite kaartje en vooral gekeken naar hun HTML en CSS.
 
@@ -44,6 +44,14 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 * https://github.com/Rapha2002/your-tribe-profile-card/issues/3
 
 * https://github.com/nmiaa/your-tribe-profile-card/issues/4
+
+**Maandag 09/09**
+
+Vandaag hebben we met ons groepje een restyling gedaan voor onze Squadpage. We hebben allemaal op Pinterest en online wat inspiratie gezocht en in ons Figma bord geplaatst. Zo kunnen we overzichtelijk kijken of we misschien toch willen veranderen van design. 
+
+Vandaag hebben we ook een workshop Figma gehad en ben ik daar dus gelijk mee aan de slag gegaan. We hebben allemaal voor de Squadpage wat uitgeprobeerd qua design en schetsen in Figma. 
+
+We gaan nu gezamenlijk een keuze maken uit ons oude design, een nieuw design met masnory grid of een nieuw design met normal grid.
 
 # your-tribe-for-life-profile-card
 
