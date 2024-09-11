@@ -31,6 +31,7 @@ Ik ben begonnen met een topbar component te maken en heb hiervoor een topbar.sve
 Tutorial die ik hiervoor heb gekeken: https://www.youtube.com/watch?v=xwiER0u9YS0.
 
 Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen bekijken.
+Ik heb een light/darkmode knop gemaakt die je kunt zien op /members-page.
 
 **Maandag 09/09**
 
