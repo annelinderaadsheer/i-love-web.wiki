@@ -7,6 +7,7 @@
 # your-tribe-for-life-squad-page
 
 **Woensdag 04/09**
+
 * [Link naar Miro Teamcanvas / Inspiratiebord](https://miro.com/app/board/uXjVKjp9VhE=/)
 
 * [Projectboard met alle taken](https://github.com/users/Jason2426/projects/8)
@@ -31,9 +32,25 @@ Tutorial die ik hiervoor heb gekeken: https://www.youtube.com/watch?v=xwiER0u9YS
 
 Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen bekijken.
 
-**Vrijdag 06/09**
+**Maandag 09/09**
+
+Vandaag hebben we met ons groepje een restyling gedaan voor onze Squadpage. We hebben allemaal op Pinterest en online wat inspiratie gezocht en in ons Figma bord geplaatst. Zo kunnen we overzichtelijk kijken of we misschien toch willen veranderen van design. 
+
+Vandaag hebben we ook een workshop Figma gehad en ben ik daar dus gelijk mee aan de slag gegaan. We hebben allemaal voor de Squadpage wat uitgeprobeerd qua design en schetsen in Figma. 
+
+We gaan nu gezamenlijk een keuze maken uit ons oude design, een nieuw design met masnory grid of een nieuw design met normal grid.
+
+**Woensdag 11/09**
+
+Uiteindelijk hebben we gekozen voor een nieuw design en gaan we alle code die we nu hebben weggooien, en opnieuw beginnen met bouwen.
+
+Ook hebben we weer de taken verdeeld en ga ik werken aan de Issue [Iteration 2 / Bouwen / Layout + Card images bouwen - Second section #29](https://github.com/Jason2426/your-tribe-for-life-squad-page/issues/29).
+
+Ik ben van plan de img van ons allemaal in een component te bouwen die ik kan hergebruiken. 
 
 # Issues ingeschoten voor 1e jaars
+
+**Vrijdag 06/09**
 
 Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite kaartje en vooral gekeken naar hun HTML en CSS.
 
@@ -44,14 +61,6 @@ Voor de 1e jaars studenten heb ik issues ingeschoten op de code van hun visite k
 * https://github.com/Rapha2002/your-tribe-profile-card/issues/3
 
 * https://github.com/nmiaa/your-tribe-profile-card/issues/4
-
-**Maandag 09/09**
-
-Vandaag hebben we met ons groepje een restyling gedaan voor onze Squadpage. We hebben allemaal op Pinterest en online wat inspiratie gezocht en in ons Figma bord geplaatst. Zo kunnen we overzichtelijk kijken of we misschien toch willen veranderen van design. 
-
-Vandaag hebben we ook een workshop Figma gehad en ben ik daar dus gelijk mee aan de slag gegaan. We hebben allemaal voor de Squadpage wat uitgeprobeerd qua design en schetsen in Figma. 
-
-We gaan nu gezamenlijk een keuze maken uit ons oude design, een nieuw design met masnory grid of een nieuw design met normal grid.
 
 # your-tribe-for-life-profile-card
 
