@@ -1,4 +1,4 @@
-## Leervragen:
+# Leervragen:
 
 * Hoe kan ik ervoor zorgen dat ik het hele jaar gemotiveerd en gefocust blijf?
 * Hoe zet ik een project op met svelte.kit?
