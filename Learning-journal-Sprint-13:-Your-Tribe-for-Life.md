@@ -8,6 +8,8 @@
 
 **Woensdag 04/09**
 
+Ik werk voor de squadpage samen in een groepje met Jason, Daan, Tristan, Christopher en Ellenoor.
+
 * [Link naar Miro Teamcanvas / Inspiratiebord](https://miro.com/app/board/uXjVKjp9VhE=/)
 
 * [Projectboard met alle taken](https://github.com/users/Jason2426/projects/8)
