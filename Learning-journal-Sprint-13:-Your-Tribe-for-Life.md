@@ -35,7 +35,7 @@ Tutorial die ik hiervoor heb gekeken: https://www.youtube.com/watch?v=xwiER0u9YS
 Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen bekijken.
 Ik heb een light/darkmode knop gemaakt die je kunt zien op /members-page.
 
-Hier zie je de commits waar ik aan heb gewerkt: [6-Topbar component #20](https://github.com/Jason2426/your-tribe-for-life-squad-page/pull/20/commits/4f5242b8179d8440057c39f324efe6d4bb11c674)
+Hier zie je de commits waar ik aan heb gewerkt: [6-Topbar component #20](https://github.com/Jason2426/your-tribe-for-life-squad-page/pull/20/commits/4f5242b8179d8440057c39f324efe6d4bb11c674), [Dark / lightmode component bouwen #15](https://github.com/Jason2426/your-tribe-for-life-squad-page/issues/15)
 
 **Maandag 09/09**
 
