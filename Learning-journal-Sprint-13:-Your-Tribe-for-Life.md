@@ -63,3 +63,7 @@ Voor het visite kaartje wat we moeten gaan maken ben ik gaan brainstormen en heb
 
 <img width="1470" alt="Scherm­afbeelding 2024-09-08 om 20 13 15" src="https://github.com/user-attachments/assets/11ad3802-cac7-4a12-87dc-70e442706f03">
 
+**Dinsdag 10/09**
+
+Voor mijn visitekaartje heb ik een deel van de code gebruikt van mijn visitekaartje uit jaar 1 alleen dan met de nieuwe styling die ik heb opgedaan tijdens het brainstormen.
+
