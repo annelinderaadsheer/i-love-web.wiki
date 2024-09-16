@@ -35,11 +35,15 @@ Tutorial die ik hiervoor heb gekeken: https://www.youtube.com/watch?v=xwiER0u9YS
 Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen bekijken.
 Ik heb een light/darkmode knop gemaakt die je kunt zien op /members-page.
 
+## Code
+
 Hier zie je de commits waar ik aan heb gewerkt: [6-Topbar component #20](https://github.com/Jason2426/your-tribe-for-life-squad-page/pull/20/commits/4f5242b8179d8440057c39f324efe6d4bb11c674), [Dark / lightmode component bouwen #15](https://github.com/Jason2426/your-tribe-for-life-squad-page/issues/15)
 
 **Maandag 09/09**
 
-Vandaag hebben we met ons groepje een restyling gedaan voor onze Squadpage. We hebben allemaal op Pinterest en online wat inspiratie gezocht en in ons Figma bord geplaatst. Zo kunnen we overzichtelijk kijken of we misschien toch willen veranderen van design. 
+## Redesign
+
+Vandaag hebben we met ons groepje een redesign gedaan voor onze Squadpage. We hebben allemaal op Pinterest en online wat inspiratie gezocht en in ons Figma bord geplaatst. Zo kunnen we overzichtelijk kijken of we misschien toch willen veranderen van design. 
 
 Vandaag hebben we ook een workshop Figma gehad en ben ik daar dus gelijk mee aan de slag gegaan. We hebben allemaal voor de Squadpage wat uitgeprobeerd qua design en schetsen in Figma. 
 
@@ -51,7 +55,23 @@ Uiteindelijk hebben we gekozen voor een nieuw design en gaan we alle code die we
 
 Ook hebben we weer de taken verdeeld en ga ik werken aan de Issue [Iteration 2 / Bouwen / Layout + Card images bouwen - Second section #29](https://github.com/Jason2426/your-tribe-for-life-squad-page/issues/29).
 
-Ik ben van plan de img van ons allemaal in een component te bouwen die ik kan hergebruiken. 
+**Maandag 16/09**
+
+## Epic - Stories - Tasks
+
+Epics helpen teams om het werk op te splitsen terwijl ze naar een groter doel toewerken en helpt teams om gefocust te kunnen werken. Een epic kun je weer onderverdelen in stories. En uit stories kun je weer user stories halen (Als bezoeker wil ik ...).
+
+Vandaag hebben we een Poker Planning gedaan met ons groepje om te kijken of al onze taken evenveel tijd kosten. Uiteindelijk hebben we dit besproken en nog onderverdeeld in kleinere taken zodat we alles in minimaal 1 dag of korter kunnen maken. 
+
+Hiervoor hebben we de MoSCoW theorie gebruikt.
+
+* Must haves: moeten af op de deadline
+* Should haves: zou af moeten zijn, is jammer als het niet af is
+* Could haves: dit kan als je tijd over hebt
+* Want to have but will not have this time round: dit zijn nuttige ideeën maar kom je nu niet aan toe
+
+De Issue waar ik eerst aan zou werken is nu onderverdeeld in twee issues. 
+De [Card image bouwen #46 ](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79918081) en de [Layout & text elementen #47 ](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022) bouwen.
 
 # Issues ingeschoten voor 1e jaars
 
