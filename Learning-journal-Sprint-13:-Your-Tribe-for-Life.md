@@ -35,7 +35,7 @@ Tutorial die ik hiervoor heb gekeken: https://www.youtube.com/watch?v=xwiER0u9YS
 Daarna heb ik de Topbar geïmporteerd naar +page.svelte om dit live te kunnen bekijken.
 Ik heb een light/darkmode knop gemaakt die je kunt zien op /members-page.
 
-## Code
+## Bouwen
 
 Hier zie je de commits waar ik aan heb gewerkt: [6-Topbar component #20](https://github.com/Jason2426/your-tribe-for-life-squad-page/pull/20/commits/4f5242b8179d8440057c39f324efe6d4bb11c674), [Dark / lightmode component bouwen #15](https://github.com/Jason2426/your-tribe-for-life-squad-page/issues/15)
 
@@ -100,4 +100,12 @@ Voor het visite kaartje wat we moeten gaan maken ben ik gaan brainstormen en heb
 **Dinsdag 10/09**
 
 Voor mijn visitekaartje heb ik een deel van de code gebruikt van mijn visitekaartje uit jaar 1 alleen dan met de nieuwe styling die ik heb opgedaan tijdens het brainstormen.
+
+## Bouwen
+
+**Donderdag 12/09**
+
+Ik heb de dynamische data ingeladen via de directus doormiddel van fetch-json. Ik heb dit alleen gedaan voor mijn eigen data, dus person/26. Vervolgens roep ik dit aan in mijn script met export let data en heb ik dit en de andere code die ik op mijn visitekaartje wilde laten zien gestyld.
+
+Ik heb ervoor gekozen om mijn visite kaartje simpel te houden zodat ik het portfolio waar ik straks aan ga werken wat meer uitgebreider kan maken. Ik heb gekozen voor een typing animatie met CSS doormiddel van keyframes. En bij de skills zie je als je erover heen hovert bij elke vaardigheid een balk met een verschillende breedte, die laat zien hoe goed ik in die skill ben.
 
