@@ -109,3 +109,6 @@ Ik heb de dynamische data ingeladen via de directus doormiddel van fetch-json. I
 
 Ik heb ervoor gekozen om mijn visite kaartje simpel te houden zodat ik het portfolio waar ik straks aan ga werken wat meer uitgebreider kan maken. Ik heb gekozen voor een typing animatie met CSS doormiddel van keyframes. En bij de skills zie je als je erover heen hovert bij elke vaardigheid een balk met een verschillende breedte, die laat zien hoe goed ik in die skill ben.
 
+**Woensdag 18/09**
+
+## Live zetten
