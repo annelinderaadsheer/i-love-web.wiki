@@ -73,6 +73,16 @@ Hiervoor hebben we de MoSCoW theorie gebruikt.
 De Issue waar ik eerst aan zou werken is nu onderverdeeld in twee issues. 
 De [Card image bouwen #46 ](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79918081) en de [Layout & text elementen #47 ](https://github.com/users/Jason2426/projects/8/views/1?pane=issue&itemId=79920022) bouwen.
 
+Hier zie je de branches waar ik uiteindelijk aan heb gewerkt: https://github.com/Jason2426/your-tribe-for-life-squad-page/branches/yours. Omdat Ellenoor en ik aan hetzelfde component hebben gewerkt op hetzelfde moment is mijn laatste deel code niet gemergd om errors te voorkomen. 
+
+**Wat heb ik hier van geleerd?**
+
+Om in de toekomst dus niet op hetzelfde moment aan hetzelfde component te werken, maar dit toch beter te verdelen.
+
+## Testen
+
+
+
 # Issues ingeschoten voor 1e jaars
 
 **Vrijdag 06/09**
