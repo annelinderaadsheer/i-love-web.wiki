@@ -112,3 +112,6 @@ Ik heb ervoor gekozen om mijn visite kaartje simpel te houden zodat ik het portf
 **Woensdag 18/09**
 
 ## Live zetten
+
+Ik heb via vercel mijn visite kaartje live gezet. 
+* Live link: https://your-tribe-for-life-profile-card-silk.vercel.app.
