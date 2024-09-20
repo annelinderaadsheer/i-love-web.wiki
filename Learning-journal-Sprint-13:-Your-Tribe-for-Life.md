@@ -81,7 +81,8 @@ Om in de toekomst dus niet op hetzelfde moment aan hetzelfde component te werken
 
 ## Testen
 
-
+We hebben allemaal een verschillende test gedaan voor de website uit de Issues.
+Ik heb een User test gedaan: https://github.com/Jason2426/your-tribe-for-life-squad-page/issues/57.
 
 # Issues ingeschoten voor 1e jaars
 
