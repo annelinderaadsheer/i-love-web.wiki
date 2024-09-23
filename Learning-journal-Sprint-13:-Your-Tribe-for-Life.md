@@ -10,9 +10,11 @@
 
 Ik werk voor de squadpage samen in een groepje met Jason, Daan, Tristan, Christopher en Ellenoor.
 
-* [Link naar Miro Teamcanvas / Inspiratiebord](https://miro.com/app/board/uXjVKjp9VhE=/)
+* [Link naar Miro Teamcanvas](https://miro.com/app/board/uXjVKjp9VhE=/)
 
-* [Projectboard met alle taken](https://github.com/users/Jason2426/projects/8)
+* [Link naar Figma inspiratiebord / schetsen](https://www.figma.com/design/krL4Tci4DLbloyYjIktS03/Team-3?node-id=16-37&node-type=canvas&t=ttzAukPkosWaKBpJ-0)
+
+* [Link naar Projectboard met alle taken](https://github.com/users/Jason2426/projects/8)
 
 * [Link naar Repository](https://github.com/Jason2426/your-tribe-for-life-squad-page)
 
