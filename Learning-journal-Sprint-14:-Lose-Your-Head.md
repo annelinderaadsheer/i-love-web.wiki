@@ -7,9 +7,9 @@ Ik heb een groepje gevormd uit de klas van 1...
 
 Ik heb ze geholpen met Prototyping voor de Client site website. (Sitemap, Wireframe, Wireflow, HiFi en Breakdown schetsen. Dit is voor de opdracht die ze uitvoeren voor hun opdrachtgever en ik heb ze vooral geholpen met de manier van schetsen en hun uit te leggen waar al deze schetsen handig voor zijn. 
 
-**02/10**
-
 ## Workshop Design Critique
+
+**02/10**
 
 3.3.2
 
