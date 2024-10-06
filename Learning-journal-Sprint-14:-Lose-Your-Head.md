@@ -17,3 +17,27 @@ Ik heb ze geholpen met Prototyping voor de Client site website. (Sitemap, Wirefr
 * https://github.com/fdnd-agency/tumi-mundo/issues/32
 * https://github.com/fdnd-agency/drop-and-heal/issues/36
 * https://github.com/lisagjh/voorhoede/issues/11
+
+
+## We love Web 
+
+**04/10**
+
+We ♥ Web met Nicolas Garnier [Creative developer](https://nico.computer/)
+
+Indépendant Creative Developer
+
+Started dev in 2012
+End of Flash, start JS for everything + WebGL
+Started freelancing in 2018
+..
+..
+
+Creative developer?
+- Fancy term for dev with an eye for creativity
+- Uses all available tools to solve a creative & technical challenge
+- Websites, apps, installations
+- JS, CSS, WebGL, Processing, Unity, GenAI, LLM
+
+At the core: code, design
+
