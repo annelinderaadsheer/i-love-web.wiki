@@ -23,21 +23,37 @@ Ik heb ze geholpen met Prototyping voor de Client site website. (Sitemap, Wirefr
 
 **04/10**
 
-We ♥ Web met Nicolas Garnier [Creative developer](https://nico.computer/)
+## We ♥ Web met Nicolas Garnier [Creative developer](https://nico.computer/)
 
-Indépendant Creative Developer
+**Independant Creative Developer**
 
-Started dev in 2012
-End of Flash, start JS for everything + WebGL
-Started freelancing in 2018
-..
-..
+Ontwikkelings en Freelance Ervaring:
 
-Creative developer?
-- Fancy term for dev with an eye for creativity
-- Uses all available tools to solve a creative & technical challenge
-- Websites, apps, installations
-- JS, CSS, WebGL, Processing, Unity, GenAI, LLM
+* Begon met ontwikkelen in 2012 en startte met freelancen in 2018.
+* Heeft samengewerkt met bureaus, productontwikkelaars en start-ups.
 
-At the core: code, design
+Technische Vaardigheden:
 
+* Ervaring met JavaScript, CSS, WebGL, Processing, Unity en Generative AI.
+
+Animaties:
+
+* Creëren van verwachtingen en verrassingen.
+* Betrekken van de gebruiker.
+* Oplossen van ontwerp of technische uitdagingen.
+
+Projecten:
+
+* Vita Architecture: Veel schuif en WebGL-animaties, waaronder een automatische tekstinvoer die synchroon loopt met audio.
+* Lief Amsterdam: Laadscherm met een brutale stijl.
+* Lifeworld: Scroll-animaties in een carrousel: voorwerpen op afstand zijn meer vervaagd, terwijl centrale elementen duidelijker en scherper zijn.
+* Loer Architectuur: Begint met een grid, gevolgd door tekst.
+* Fila Brand: 3D-afbeelding met Three.js.
+* Alcest: Soms zijn subtiele animaties ook effectief.
+
+Aanbevelingen voor Animaties:
+
+* Beschouw animaties en interacties als een uitbreiding van de oorspronkelijke intentie.
+* Wees open-minded en vraag jezelf af wat de animaties bijdragen.
+* Vraag om feedback en wees bereid veel tijd aan animaties te besteden.
+* Te veel animaties kunnen gebruikers storen.
