@@ -18,12 +18,9 @@ Ik heb ze geholpen met Prototyping voor de Client site website. (Sitemap, Wirefr
 * https://github.com/fdnd-agency/drop-and-heal/issues/36
 * https://github.com/lisagjh/voorhoede/issues/11
 
-
-## We love Web 
+## We ♥ Web met Nicolas Garnier [Creative developer](https://nico.computer/)
 
 **04/10**
-
-## We ♥ Web met Nicolas Garnier [Creative developer](https://nico.computer/)
 
 **Independant Creative Developer**
 
